@@ -4,7 +4,7 @@ const menuItems = [
   { name: "Green Day Bowl", category: "bowls", label: "FRESH START", description: "Herby rice, crisp greens, roasted veg and a bright dressing.", price: 159, image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=82", alt: "A fresh bowl with colourful vegetables", tag: "Feel-good bowl" },
   { name: "Rajma Chawal Bowl", category: "bowls", label: "A NORTH INDIAN CLASSIC", description: "Slow-style rajma over rice, with a little onion crunch.", price: 139, image: "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=82", alt: "A warm bowl of comfort food", tag: "Comfort pick" },
   { name: "Masala Aloo Bites", category: "sides", label: "JUST ONE MORE", description: "Crisp outside, soft inside, tossed with house-style masala.", price: 79, image: "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=82", alt: "Crispy golden potato bites", tag: "Shareable" },
-  { name: "Nimbu Mint Cooler", category: "sides", label: "SIP & RESET", description: "A chilled citrus cooler with a fresh mint finish.", price: 59, image: "https://images.unsplash.com/photo-1513558161293-cdaf765edfd7?auto=format&fit=crop&w=900&q=82", alt: "A refreshing drink with citrus", tag: "Cool sip" },
+  { name: "Nimbu Mint Cooler", category: "sides", label: "SIP & RESET", description: "A chilled citrus cooler with a fresh mint finish.", price: 59, image: "https://images.unsplash.com/photo-1671713682259-d36d07e10d80?auto=format&fit=crop&w=900&q=82", alt: "A refreshing drink with citrus", tag: "Cool sip" },
 ];
 
 const config = window.BUSINESS_CONFIG || {};
@@ -43,6 +43,7 @@ function updateCart() {
   document.getElementById("cart-count").textContent = count;
   document.getElementById("cart-total").textContent = money(total);
   document.getElementById("order-button").disabled = count === 0;
+  document.getElementById("cart-bar").classList.toggle("visible", count > 0);
 }
 
 function showToast(message) {
