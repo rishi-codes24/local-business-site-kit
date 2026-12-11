@@ -20,12 +20,20 @@
       .demo-contact { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 32px; padding: 0 11px; border-radius: 999px; background: #244a3a; color: #fff; font-size: 12px; font-weight: 700; letter-spacing: normal; text-transform: none; text-decoration: none; }
       .demo-contact:hover { background: #19392e; }
       .demo-contact:focus-visible { outline: 2px solid #244a3a; outline-offset: 2px; }
+      .demo-contact-group { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 5px 7px; }
+      .demo-contact-prompt { font-size: 12px; text-transform: none; letter-spacing: normal; }
+      .demo-contact-secondary { background: transparent; color: #244a3a; box-shadow: inset 0 0 0 1px #244a3a; }
+      .demo-contact-secondary:hover { background: #dbe3d2; }
     </style>
   </head>
   <body>
     <div class="demo-ribbon demo-ribbon-with-contact">
       <span class="demo-ribbon-label"><span class="demo-dot" aria-hidden="true"></span>Portfolio demo · sample details and prices</span>
-      <a class="demo-contact" href="https://www.linkedin.com/in/rishi-kashyap-68617030a/" target="_blank" rel="noopener noreferrer">Want a site like this? <span aria-hidden="true">↗</span></a>
+      <span class="demo-contact-group">
+        <strong class="demo-contact-prompt">Want a site like this?</strong>
+        <a class="demo-contact" href="https://www.linkedin.com/in/rishi-kashyap-68617030a/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a class="demo-contact demo-contact-secondary" href="https://www.instagram.com/rishi_____07/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+      </span>
     </div>
     <header class="site-header">
       <a class="brand" href="#top" aria-label="Dabba Diary home">
