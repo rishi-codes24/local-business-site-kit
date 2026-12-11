@@ -13,9 +13,20 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+    <style>
+      .demo-ribbon.demo-ribbon-with-contact { height: auto; min-height: 28px; flex-wrap: wrap; gap: 4px 12px; padding: 5px 12px; text-align: center; }
+      .demo-ribbon-label { display: inline-flex; align-items: center; gap: 8px; }
+      .demo-ribbon-label .demo-dot { flex: none; }
+      .demo-contact { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 32px; padding: 0 11px; border-radius: 999px; background: #244a3a; color: #fff; font-size: 12px; font-weight: 700; letter-spacing: normal; text-transform: none; text-decoration: none; }
+      .demo-contact:hover { background: #19392e; }
+      .demo-contact:focus-visible { outline: 2px solid #244a3a; outline-offset: 2px; }
+    </style>
   </head>
   <body>
-    <div class="demo-ribbon"><span class="demo-dot"></span> Portfolio demo · sample business details and prices</div>
+    <div class="demo-ribbon demo-ribbon-with-contact">
+      <span class="demo-ribbon-label"><span class="demo-dot" aria-hidden="true"></span>Portfolio demo · sample details and prices</span>
+      <a class="demo-contact" href="https://www.linkedin.com/in/rishi-kashyap-68617030a/" target="_blank" rel="noopener noreferrer">Want a site like this? <span aria-hidden="true">↗</span></a>
+    </div>
     <header class="site-header">
       <a class="brand" href="#top" aria-label="Dabba Diary home">
         <span class="brand-mark" aria-hidden="true">dd</span>
